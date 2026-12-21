@@ -1,12 +1,12 @@
 # Alessandro Carella
 
-Service developer (**AI & Data Engineer)** @ **OpenWork** · Bari, Italy
+Service developer (**AI & Data Engineer**) @ **OpenWork** · Bari, Italy
 
 I build AI and data systems end to end: from research and architecture proposals to evaluation and live pilots. I have a BSc in Computer Science (University of Bari) and an MSc in Data Science & Business Informatics (University of Pisa), with a thesis on visualizing explainable AI.
 
 ## Currently
 
-At [OpenWork](https://www.linkedin.com/company/openwork-srl) I design and build AI features for Jamio, a low-code business process automation platform. 
+At [OpenWork](https://www.linkedin.com/company/openwork-srl), I design and build AI features for Jamio, a low-code business process automation platform. 
 
 ## Tools I use most
 
